@@ -19,4 +19,6 @@
 
 ### 蜘蛛池站群服务器 全网最低价 [https://ihk.cc](https://ihk.cc)
 
-### 使用20年以上历史老域名,亲测50条域名日蜘蛛量300w+ [https://www.gname.com/shop/334728](https://www.gname.com/shop/334728)
+### 使用20年以上历史老域名,亲测50条域名日蜘蛛量300w+ 
+
+### 历史老域名评价购买地址[https://www.gname.com/shop/334728](https://www.gname.com/shop/334728)
